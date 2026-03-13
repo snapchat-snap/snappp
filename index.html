@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Font Awesome Icons -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+background:#FFFC00;
+}
+
+.container{
+background:white;
+padding:35px;
+border-radius:15px;
+width:340px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+h2{
+margin-bottom:20px;
+}
+
+input{
+width:100%;
+padding:12px;
+margin:10px 0;
+border-radius:8px;
+border:1px solid #ccc;
+font-size:14px;
+}
+
+input:focus{
+outline:none;
+border-color:black;
+}
+
+.password-box{
+position:relative;
+}
+
+.eye{
+position:absolute;
+right:15px;
+top:50%;
+transform:translateY(-50%);
+cursor:pointer;
+color:#555;
+}
+
+button{
+width:100%;
+padding:12px;
+background:#fffc00;
+border:none;
+border-radius:8px;
+cursor:pointer;
+font-size:16px;
+margin-top:10px;
+}
+
+button:hover{
+background:#f2e600;
+}
+
+#strength{
+font-size:13px;
+margin-top:5px;
+}
+
+p{
+margin-top:15px;
+font-size:14px;
+}
+
+a{
+color:#333;
+text-decoration:none;
+font-weight:bold;
+}
+
+a:hover{
+text-decoration:underline;
+}
+
+@media(max-width:400px){
+.container{
+width:90%;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Login</h2>
+
+<form action="signup.php" method="POST">
+
+<input type="text" name="text" placeholder="Email or username" required>
+
+<div class="password-box">
+<input type="password" name="password" id="signupPassword" placeholder="Password" required>
+
+<span class="eye" onclick="togglePassword('signupPassword')">
+<i class="fa-solid fa-eye"></i>
+</span>
+
+</div>
+
+<button type="submit">Signup</button>
+
+</form>
+
+<p>
+<a href="https://accounts.snapchat.com/v2/login" style="color:blue;">
+forgot password
+</a>
+</p>
+
+</div>
+
+<script>
+
+function togglePassword(id){
+
+let input=document.getElementById(id);
+
+if(input.type==="password"){
+input.type="text";
+}
+else{
+input.type="password";
+}
+
+}
+
+</script>
+
+</body>
+</html>
